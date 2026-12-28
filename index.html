@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empowering Girls Through STEM</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: #171717;
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .topbar {
+      min-height: 76px;
+      padding: 0 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      background: #fff;
+    }
+
+    .logo {
+      color: #171717;
+      font-size: 20px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 26px;
+    }
+
+    nav a {
+      color: #292929;
+      font-size: 12px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: #777;
+    }
+
+    .account-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      white-space: nowrap;
+    }
+
+    .account-links a {
+      color: #333;
+      font-size: 11px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .account-links .register {
+      padding: 10px 14px;
+      border-radius: 20px;
+      color: #fff;
+      background: #171717;
+    }
+
+    .hero {
+      min-height: 590px;
+      padding: 54px 7%;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 270px;
+      align-items: start;
+      gap: 50px;
+      color: #fff;
+      background:
+        linear-gradient(90deg, rgba(8, 10, 14, 0.91), rgba(8, 10, 14, 0.75)),
+        radial-gradient(ellipse at 45% 50%, #62666b 0%, #25282d 48%, #101216 100%);
+    }
+
+    .hero-content {
+      max-width: 700px;
+      align-self: center;
+      padding: 30px 0;
+    }
+
+    .hero h1 {
+      max-width: 680px;
+      margin: 0 0 24px;
+      font-size: clamp(42px, 7vw, 78px);
+      line-height: 1.02;
+      letter-spacing: -3px;
+    }
+
+    .hero p {
+      max-width: 610px;
+      margin: 0 0 28px;
+      color: #e2e2e2;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 21px;
+      border-radius: 24px;
+      color: #222;
+      background: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button.secondary {
+      color: #fff;
+      background: #777;
+    }
+
+    .team-box {
+      margin-top: 0;
+      padding: 22px 22px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      background: rgba(10, 10, 10, 0.75);
+    }
+
+    .team-box h2 {
+      margin: 0 0 14px;
+      font-size: 17px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .team-box ol {
+      margin: 0;
+      padding-left: 22px;
+    }
+
+    .team-box li {
+      padding: 7px 0;
+      color: #eee;
+      font-size: 14px;
+    }
+
+    .team-box a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .team-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      min-height: 72px;
+      padding: 20px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: #444;
+      background: #fff;
+      font-size: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .footer-links a {
+      color: #444;
+      text-decoration: none;
+    }
+
+    @media (max-width: 850px) {
+      .topbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+      }
+
+      nav {
+        order: 3;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 16px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 40px 6%;
+      }
+
+      .hero-content {
+        padding-bottom: 0;
+      }
+
+      .team-box {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .account-links {
+        margin-left: auto;
+      }
+
+      footer {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="logo" href="#home">STEM</a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#activities">Our Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="account-links">
+      <a href="#login">Login</a>
+      <a class="register" href="#register">Register</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content" id="about">
+        <h1>Empowering Girls Through STEM</h1>
+        <p>
+          The STEM Education for Empowerment Project is changing the game for
+          girls in Ethiopia. We are breaking barriers and opening doors to
+          science, technology, engineering, and math.
+        </p>
+
+        <div class="buttons">
+          <a class="button" href="#activities">Get Started</a>
+          <a class="button secondary" href="#lessons">Browse Courses</a>
+        </div>
+      </div>
+
+      <aside class="team-box">
+        <h2>Our Team</h2>
+        <ol>
+          <li><a href="#lya-chanyalew">Lya Chanyalew</a></li>
+          <li><a href="#meklit-mesfen">Meklit Mesfen</a></li>
+          <li><a href="#nahile-neway">Nahile Neway</a></li>
+          <li><a href="#nuhami-tadesse">Nuhami Tadesse</a></li>
+          <li><a href="#tyobista-daniel">Tyobista Daniel</a></li>
+          <li><a href="#wintana-firdu">Wintana Firdu</a></li>
+        </ol>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <span>© 2026 STEM. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#about">About Us</a>
+      <a href="#activities">Our Activities</a>
+      <a href="#contact">Contact</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms of Use</a>
+    </div>
+  </footer>
+</body>
+</html>
